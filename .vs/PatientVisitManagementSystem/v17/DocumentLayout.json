@@ -3,12 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\Musta\\OneDrive\\Desktop\\CyberNetics\\task-2\\PatientVisitManagementSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E46D6223-0B8A-4392-AAB7-BC004F8AA1E3}|PatientVisitManagementSystem\\PatientVisitManagementSystem.PresentationLayer.csproj|c:\\users\\musta\\onedrive\\desktop\\cybernetics\\task-2\\patientvisitmanagementsystem\\patientvisitmanagementsystem\\controllers\\analyticscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E46D6223-0B8A-4392-AAB7-BC004F8AA1E3}|PatientVisitManagementSystem\\PatientVisitManagementSystem.PresentationLayer.csproj|solutionrelative:patientvisitmanagementsystem\\controllers\\analyticscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{35BE6245-9F3C-482B-B386-14E8C52BA3C7}|PatientVisitManagementSystem.DomainLayer\\PatientVisitManagementSystem.DomainLayer.csproj|c:\\users\\musta\\onedrive\\desktop\\cybernetics\\task-2\\patientvisitmanagementsystem\\patientvisitmanagementsystem.domainlayer\\interfaces\\ianalyticsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35BE6245-9F3C-482B-B386-14E8C52BA3C7}|PatientVisitManagementSystem.DomainLayer\\PatientVisitManagementSystem.DomainLayer.csproj|solutionrelative:patientvisitmanagementsystem.domainlayer\\interfaces\\ianalyticsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB00877-AE73-442E-857D-DF499DB41FB7}|PatientVisitManagementSystem.InfraStructureLayer\\PatientVisitManagementSystem.InfraStructureLayer.csproj|c:\\users\\musta\\onedrive\\desktop\\cybernetics\\task-2\\patientvisitmanagementsystem\\patientvisitmanagementsystem.infrastructurelayer\\data\\interfacesimplementation\\analyticsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB00877-AE73-442E-857D-DF499DB41FB7}|PatientVisitManagementSystem.InfraStructureLayer\\PatientVisitManagementSystem.InfraStructureLayer.csproj|solutionrelative:patientvisitmanagementsystem.infrastructurelayer\\data\\interfacesimplementation\\analyticsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6E6A87A-B799-43EC-B94B-DF31E9DF6C34}|PatientVisitManagementSystem.ApplicationLayer\\PatientVisitManagementSystem.ApplicationLayer.csproj|c:\\users\\musta\\onedrive\\desktop\\cybernetics\\task-2\\patientvisitmanagementsystem\\patientvisitmanagementsystem.applicationlayer\\iservicesinterfaces\\ianalyticservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6E6A87A-B799-43EC-B94B-DF31E9DF6C34}|PatientVisitManagementSystem.ApplicationLayer\\PatientVisitManagementSystem.ApplicationLayer.csproj|solutionrelative:patientvisitmanagementsystem.applicationlayer\\iservicesinterfaces\\ianalyticservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D6E6A87A-B799-43EC-B94B-DF31E9DF6C34}|PatientVisitManagementSystem.ApplicationLayer\\PatientVisitManagementSystem.ApplicationLayer.csproj|c:\\users\\musta\\onedrive\\desktop\\cybernetics\\task-2\\patientvisitmanagementsystem\\patientvisitmanagementsystem.applicationlayer\\services\\analyticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D6E6A87A-B799-43EC-B94B-DF31E9DF6C34}|PatientVisitManagementSystem.ApplicationLayer\\PatientVisitManagementSystem.ApplicationLayer.csproj|solutionrelative:patientvisitmanagementsystem.applicationlayer\\services\\analyticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E46D6223-0B8A-4392-AAB7-BC004F8AA1E3}|PatientVisitManagementSystem\\PatientVisitManagementSystem.PresentationLayer.csproj|c:\\users\\musta\\onedrive\\desktop\\cybernetics\\task-2\\patientvisitmanagementsystem\\patientvisitmanagementsystem\\controllers\\analyticscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E46D6223-0B8A-4392-AAB7-BC004F8AA1E3}|PatientVisitManagementSystem\\PatientVisitManagementSystem.PresentationLayer.csproj|solutionrelative:patientvisitmanagementsystem\\controllers\\analyticscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -31,27 +43,66 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "AnalyticsService.cs",
-              "DocumentMoniker": "C:\\Users\\Musta\\OneDrive\\Desktop\\CyberNetics\\task-2\\PatientVisitManagementSystem\\PatientVisitManagementSystem.ApplicationLayer\\Services\\AnalyticsService.cs",
-              "RelativeDocumentMoniker": "PatientVisitManagementSystem.ApplicationLayer\\Services\\AnalyticsService.cs",
-              "ToolTip": "C:\\Users\\Musta\\OneDrive\\Desktop\\CyberNetics\\task-2\\PatientVisitManagementSystem\\PatientVisitManagementSystem.ApplicationLayer\\Services\\AnalyticsService.cs",
-              "RelativeToolTip": "PatientVisitManagementSystem.ApplicationLayer\\Services\\AnalyticsService.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAYwB4AAAA+AAAAAAAAAA==",
+              "Title": "AnalyticsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Musta\\OneDrive\\Desktop\\CyberNetics\\task-2\\PatientVisitManagementSystem\\PatientVisitManagementSystem.InfraStructureLayer\\Data\\InterfacesImplementation\\AnalyticsRepository.cs",
+              "RelativeDocumentMoniker": "PatientVisitManagementSystem.InfraStructureLayer\\Data\\InterfacesImplementation\\AnalyticsRepository.cs",
+              "ToolTip": "C:\\Users\\Musta\\OneDrive\\Desktop\\CyberNetics\\task-2\\PatientVisitManagementSystem\\PatientVisitManagementSystem.InfraStructureLayer\\Data\\InterfacesImplementation\\AnalyticsRepository.cs",
+              "RelativeToolTip": "PatientVisitManagementSystem.InfraStructureLayer\\Data\\InterfacesImplementation\\AnalyticsRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBMAAABZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-04T03:24:24.987Z",
+              "WhenOpened": "2025-09-04T05:34:47.154Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "IAnalyticsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Musta\\OneDrive\\Desktop\\CyberNetics\\task-2\\PatientVisitManagementSystem\\PatientVisitManagementSystem.DomainLayer\\Interfaces\\IAnalyticsRepository.cs",
+              "RelativeDocumentMoniker": "PatientVisitManagementSystem.DomainLayer\\Interfaces\\IAnalyticsRepository.cs",
+              "ToolTip": "C:\\Users\\Musta\\OneDrive\\Desktop\\CyberNetics\\task-2\\PatientVisitManagementSystem\\PatientVisitManagementSystem.DomainLayer\\Interfaces\\IAnalyticsRepository.cs",
+              "RelativeToolTip": "PatientVisitManagementSystem.DomainLayer\\Interfaces\\IAnalyticsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T05:34:40.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "AnalyticsController.cs",
               "DocumentMoniker": "C:\\Users\\Musta\\OneDrive\\Desktop\\CyberNetics\\task-2\\PatientVisitManagementSystem\\PatientVisitManagementSystem\\Controllers\\AnalyticsController.cs",
               "RelativeDocumentMoniker": "PatientVisitManagementSystem\\Controllers\\AnalyticsController.cs",
               "ToolTip": "C:\\Users\\Musta\\OneDrive\\Desktop\\CyberNetics\\task-2\\PatientVisitManagementSystem\\PatientVisitManagementSystem\\Controllers\\AnalyticsController.cs",
               "RelativeToolTip": "PatientVisitManagementSystem\\Controllers\\AnalyticsController.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAA1AAAAAAAAAA==",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCQAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-04T03:21:51.318Z",
+              "WhenOpened": "2025-09-04T05:06:18.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AnalyticsService.cs",
+              "DocumentMoniker": "C:\\Users\\Musta\\OneDrive\\Desktop\\CyberNetics\\task-2\\PatientVisitManagementSystem\\PatientVisitManagementSystem.ApplicationLayer\\Services\\AnalyticsService.cs",
+              "RelativeDocumentMoniker": "PatientVisitManagementSystem.ApplicationLayer\\Services\\AnalyticsService.cs",
+              "ToolTip": "C:\\Users\\Musta\\OneDrive\\Desktop\\CyberNetics\\task-2\\PatientVisitManagementSystem\\PatientVisitManagementSystem.ApplicationLayer\\Services\\AnalyticsService.cs",
+              "RelativeToolTip": "PatientVisitManagementSystem.ApplicationLayer\\Services\\AnalyticsService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBIAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T05:05:43.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IAnalyticService.cs",
+              "DocumentMoniker": "C:\\Users\\Musta\\OneDrive\\Desktop\\CyberNetics\\task-2\\PatientVisitManagementSystem\\PatientVisitManagementSystem.ApplicationLayer\\IServicesInterfaces\\IAnalyticService.cs",
+              "RelativeDocumentMoniker": "PatientVisitManagementSystem.ApplicationLayer\\IServicesInterfaces\\IAnalyticService.cs",
+              "ToolTip": "C:\\Users\\Musta\\OneDrive\\Desktop\\CyberNetics\\task-2\\PatientVisitManagementSystem\\PatientVisitManagementSystem.ApplicationLayer\\IServicesInterfaces\\IAnalyticService.cs",
+              "RelativeToolTip": "PatientVisitManagementSystem.ApplicationLayer\\IServicesInterfaces\\IAnalyticService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T05:05:29.698Z",
               "EditorCaption": ""
             }
           ]

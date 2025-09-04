@@ -59,6 +59,12 @@ namespace PatientVisitManagementSystem.InfraStructureLayer.Data.Context
             .HasIndex(p => p.InsuranceNo)
             .IsUnique()
             .HasFilter("[InsuranceNo] IS NOT NULL");
+
+
+            modelBuilder.Entity<LabResult>().HasIndex(l => l.TestName);
+            modelBuilder.Entity<Visit>().HasIndex(v => v.Date);
+            modelBuilder.Entity<Visit>().HasIndex(v => v.PatientId);
+
         }
 
 

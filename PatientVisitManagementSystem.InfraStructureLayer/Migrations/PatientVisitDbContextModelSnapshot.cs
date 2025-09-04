@@ -70,7 +70,7 @@ namespace PatientVisitManagementSystem.InfraStructureLayer.Migrations
 
                     b.Property<string>("TestName")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasColumnType("nvarchar(450)");
 
                     b.Property<string>("Unit")
                         .HasColumnType("nvarchar(max)");
@@ -79,6 +79,8 @@ namespace PatientVisitManagementSystem.InfraStructureLayer.Migrations
                         .HasColumnType("int");
 
                     b.HasKey("Id");
+
+                    b.HasIndex("TestName");
 
                     b.HasIndex("visitId");
 
@@ -139,6 +141,8 @@ namespace PatientVisitManagementSystem.InfraStructureLayer.Migrations
                         .HasColumnType("nvarchar(max)");
 
                     b.HasKey("Id");
+
+                    b.HasIndex("Date");
 
                     b.HasIndex("PatientId");
 

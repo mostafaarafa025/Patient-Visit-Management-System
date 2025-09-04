@@ -17,7 +17,7 @@ namespace PatientVisitManagementSystem.InfraStructureLayer.Data.InterfacesImplem
         {
             this.context = context;
         }
-        public async Task<List<(string TestName, int Count)>> GetTopLabTestsAsync(int top = 2)
+        public async Task<List<(string TestName, int Count)>> GetTopLabTestsAsync(int top)
         {
             var rows = await context.LabResults
                 .AsNoTracking()
@@ -47,6 +47,27 @@ namespace PatientVisitManagementSystem.InfraStructureLayer.Data.InterfacesImplem
             return data.Select(x => (x.PatientName, x.VisitCount)).ToList();
         }
 
+        public async Task<List<(string PatientName, int VisitCount)>> GetFrequentPatientsAboveAverageAsync()
+        {
+            var oneYearAgo = DateTime.UtcNow.AddYears(-1);
+            var patientVisits = await context.Visits
+                .AsNoTracking()
+                .Where(v => v.Date >= oneYearAgo)
+                .GroupBy(v => v.Patient.Name)
+                .Select(g => new { PatientName = g.Key, VisitCount = g.Count() })
+                .ToListAsync();
+
+            if (!patientVisits.Any())
+                return new List<(string, int)>();
+
+            var average = patientVisits.Average(x => x.VisitCount);
+
+            return patientVisits
+                .Where(x => x.VisitCount > average)
+                .OrderByDescending(x => x.VisitCount)
+                .Select(x => (x.PatientName, x.VisitCount))
+                .ToList();
+        }
     }
 }
 

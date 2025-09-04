@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PatientVisitManagementSystem.ApplicationLayer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cfcee2b9e04c3fc2d964e7182ef9d0f2365bdc0f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7963ed1de6444b1b30d0fb8ac25d2615232a60a7")]
 [assembly: System.Reflection.AssemblyProductAttribute("PatientVisitManagementSystem.ApplicationLayer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PatientVisitManagementSystem.ApplicationLayer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

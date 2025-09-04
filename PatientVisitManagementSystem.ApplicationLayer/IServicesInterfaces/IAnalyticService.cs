@@ -9,7 +9,8 @@ namespace PatientVisitManagementSystem.ApplicationLayer.IServicesInterfaces
 {
     public interface IAnalyticService
     {
-        Task<List<LabTestAnalyticsDto>> GetTopTestsAsync(int top = 2);
+        Task<List<LabTestAnalyticsDto>> GetTopTestsAsync(int top);
         Task<List<FrequentPatientDto>> GetFrequentPatientsAsync(int minVisits);
+        Task<List<FrequentPatientDto>> GetFrequentPatientsAboveAverageAsync();
     }
 }

@@ -30,5 +30,12 @@ namespace PatientVisitManagementSystem.PresentationLayer.Controllers
             var result = await analyticService.GetFrequentPatientsAsync(minVisits);
             return Ok(result);
         }
+
+        [HttpGet("frequent-patients-above-average")]
+        public async Task<ActionResult<List<FrequentPatientDto>>> GetFrequentPatientsAboveAverage()
+        {
+            var result = await analyticService.GetFrequentPatientsAboveAverageAsync();
+            return Ok(result);
+        }
     }
 }

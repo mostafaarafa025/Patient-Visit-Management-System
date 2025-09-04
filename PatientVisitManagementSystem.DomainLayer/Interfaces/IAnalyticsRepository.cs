@@ -8,7 +8,8 @@ namespace PatientVisitManagementSystem.DomainLayer.Interfaces
 {
     public interface IAnalyticsRepository
     {
-        Task<List<(string TestName, int Count)>> GetTopLabTestsAsync(int top = 2);
+        Task<List<(string TestName, int Count)>> GetTopLabTestsAsync(int top);
         Task<List<(string PatientName, int VisitCount)>> GetFrequentPatientsAsync(int minVisits);
+        Task<List<(string PatientName, int VisitCount)>> GetFrequentPatientsAboveAverageAsync();
     }
 }

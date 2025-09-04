@@ -16,7 +16,7 @@ namespace PatientVisitManagementSystem.ApplicationLayer.Services
         {
             this.unitOfWork = unitOfWork;
         }
-        public async Task<List<LabTestAnalyticsDto>> GetTopTestsAsync(int top = 2)
+        public async Task<List<LabTestAnalyticsDto>> GetTopTestsAsync(int top)
         {
             var results=await unitOfWork.analyticsRepository.GetTopLabTestsAsync(top);
             return results.Select(r => new LabTestAnalyticsDto
@@ -25,10 +25,20 @@ namespace PatientVisitManagementSystem.ApplicationLayer.Services
                 Count = r.Count
             }).ToList();
         }
-
         public async Task<List<FrequentPatientDto>> GetFrequentPatientsAsync(int minVisits)
         {
             var results = await unitOfWork.analyticsRepository.GetFrequentPatientsAsync(minVisits);
+
+            return results.Select(r => new FrequentPatientDto
+            {
+                PatientName = r.PatientName,
+                VisitCount = r.VisitCount
+            }).ToList();
+        }
+
+        public async Task<List<FrequentPatientDto>> GetFrequentPatientsAboveAverageAsync()
+        {
+            var results = await unitOfWork.analyticsRepository.GetFrequentPatientsAboveAverageAsync();
 
             return results.Select(r => new FrequentPatientDto
             {
