@@ -1,0 +1,16 @@
+C:\Users\Musta\OneDrive\Desktop\CyberNetics\task-2\PatientVisitManagementSystem\PatientVisitManagementSystem.ApplicationLayer\bin\Debug\net8.0\PatientVisitManagementSystem.ApplicationLayer.deps.json
+C:\Users\Musta\OneDrive\Desktop\CyberNetics\task-2\PatientVisitManagementSystem\PatientVisitManagementSystem.ApplicationLayer\bin\Debug\net8.0\PatientVisitManagementSystem.ApplicationLayer.dll
+C:\Users\Musta\OneDrive\Desktop\CyberNetics\task-2\PatientVisitManagementSystem\PatientVisitManagementSystem.ApplicationLayer\bin\Debug\net8.0\PatientVisitManagementSystem.ApplicationLayer.pdb
+C:\Users\Musta\OneDrive\Desktop\CyberNetics\task-2\PatientVisitManagementSystem\PatientVisitManagementSystem.ApplicationLayer\bin\Debug\net8.0\PatientVisitManagementSystem.DomainLayer.dll
+C:\Users\Musta\OneDrive\Desktop\CyberNetics\task-2\PatientVisitManagementSystem\PatientVisitManagementSystem.ApplicationLayer\bin\Debug\net8.0\PatientVisitManagementSystem.DomainLayer.pdb
+C:\Users\Musta\OneDrive\Desktop\CyberNetics\task-2\PatientVisitManagementSystem\PatientVisitManagementSystem.ApplicationLayer\obj\Debug\net8.0\PatientVisitManagementSystem.ApplicationLayer.csproj.AssemblyReference.cache
+C:\Users\Musta\OneDrive\Desktop\CyberNetics\task-2\PatientVisitManagementSystem\PatientVisitManagementSystem.ApplicationLayer\obj\Debug\net8.0\PatientVisitManagementSystem.ApplicationLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Musta\OneDrive\Desktop\CyberNetics\task-2\PatientVisitManagementSystem\PatientVisitManagementSystem.ApplicationLayer\obj\Debug\net8.0\PatientVisitManagementSystem.ApplicationLayer.AssemblyInfoInputs.cache
+C:\Users\Musta\OneDrive\Desktop\CyberNetics\task-2\PatientVisitManagementSystem\PatientVisitManagementSystem.ApplicationLayer\obj\Debug\net8.0\PatientVisitManagementSystem.ApplicationLayer.AssemblyInfo.cs
+C:\Users\Musta\OneDrive\Desktop\CyberNetics\task-2\PatientVisitManagementSystem\PatientVisitManagementSystem.ApplicationLayer\obj\Debug\net8.0\PatientVisitManagementSystem.ApplicationLayer.csproj.CoreCompileInputs.cache
+C:\Users\Musta\OneDrive\Desktop\CyberNetics\task-2\PatientVisitManagementSystem\PatientVisitManagementSystem.ApplicationLayer\obj\Debug\net8.0\PatientV.ADBF8D53.Up2Date
+C:\Users\Musta\OneDrive\Desktop\CyberNetics\task-2\PatientVisitManagementSystem\PatientVisitManagementSystem.ApplicationLayer\obj\Debug\net8.0\PatientVisitManagementSystem.ApplicationLayer.dll
+C:\Users\Musta\OneDrive\Desktop\CyberNetics\task-2\PatientVisitManagementSystem\PatientVisitManagementSystem.ApplicationLayer\obj\Debug\net8.0\refint\PatientVisitManagementSystem.ApplicationLayer.dll
+C:\Users\Musta\OneDrive\Desktop\CyberNetics\task-2\PatientVisitManagementSystem\PatientVisitManagementSystem.ApplicationLayer\obj\Debug\net8.0\PatientVisitManagementSystem.ApplicationLayer.pdb
+C:\Users\Musta\OneDrive\Desktop\CyberNetics\task-2\PatientVisitManagementSystem\PatientVisitManagementSystem.ApplicationLayer\obj\Debug\net8.0\ref\PatientVisitManagementSystem.ApplicationLayer.dll
+C:\Users\Musta\OneDrive\Desktop\CyberNetics\task-2\PatientVisitManagementSystem\PatientVisitManagementSystem.ApplicationLayer\obj\Debug\net8.0\PatientVisitManagementSystem.ApplicationLayer.sourcelink.json

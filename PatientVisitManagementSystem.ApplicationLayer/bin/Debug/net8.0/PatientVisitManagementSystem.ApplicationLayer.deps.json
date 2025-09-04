@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "PatientVisitManagementSystem.ApplicationLayer/1.0.0": {
+        "dependencies": {
+          "PatientVisitManagementSystem.DomainLayer": "1.0.0"
+        },
+        "runtime": {
+          "PatientVisitManagementSystem.ApplicationLayer.dll": {}
+        }
+      },
+      "PatientVisitManagementSystem.DomainLayer/1.0.0": {
+        "runtime": {
+          "PatientVisitManagementSystem.DomainLayer.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PatientVisitManagementSystem.ApplicationLayer/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PatientVisitManagementSystem.DomainLayer/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

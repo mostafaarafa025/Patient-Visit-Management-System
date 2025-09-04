@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "HFlgN1qesI5/vlyOTPAL4m3+jJ5/TdpXEGELoHL7mQA=",
+  "Source": "PatientVisitManagementSystem.PresentationLayer",
+  "BasePath": "_content/PatientVisitManagementSystem.PresentationLayer",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
