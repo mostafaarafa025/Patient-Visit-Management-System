@@ -14,6 +14,7 @@ namespace PatientVisitManagementSystem.InfraStructureLayer.Data.IUnitOfWorkImple
         private readonly PatientVisitDbContext context;
         private IBillingRepository _billingRepository;
         private IPatientRepository _patientRepository;
+        private IAnalyticsRepository _analyticsRepository;
         private IVisitRepository _visitRepository;
         public UnitOfWork(PatientVisitDbContext context) 
         {
@@ -26,6 +27,15 @@ namespace PatientVisitManagementSystem.InfraStructureLayer.Data.IUnitOfWorkImple
             if(_patientRepository==null)
                     _patientRepository=new PatientRepository(context);
             return _patientRepository;
+            }
+        }
+        public IAnalyticsRepository analyticsRepository
+        {
+            get
+            {
+                if (_analyticsRepository == null)
+                    _analyticsRepository = new AnalyticsRepository(context);
+                return _analyticsRepository;
             }
         }
         public IVisitRepository visitRepository

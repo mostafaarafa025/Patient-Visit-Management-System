@@ -1,5 +1,7 @@
 ﻿using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
+using System.Collections.Generic;
+using System.Threading.Tasks;
 using PatientVisitManagementSystem.ApplicationLayer.IServicesInterfaces;
 
 namespace PatientVisitManagementSystem.PresentationLayer.Controllers

@@ -1,7 +1,16 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Musta\\OneDrive\\Desktop\\CyberNetics\\task-2\\PatientVisitManagementSystem\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E46D6223-0B8A-4392-AAB7-BC004F8AA1E3}|PatientVisitManagementSystem\\PatientVisitManagementSystem.PresentationLayer.csproj|c:\\users\\musta\\onedrive\\desktop\\cybernetics\\task-2\\patientvisitmanagementsystem\\patientvisitmanagementsystem\\controllers\\analyticscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E46D6223-0B8A-4392-AAB7-BC004F8AA1E3}|PatientVisitManagementSystem\\PatientVisitManagementSystem.PresentationLayer.csproj|solutionrelative:patientvisitmanagementsystem\\controllers\\analyticscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6E6A87A-B799-43EC-B94B-DF31E9DF6C34}|PatientVisitManagementSystem.ApplicationLayer\\PatientVisitManagementSystem.ApplicationLayer.csproj|c:\\users\\musta\\onedrive\\desktop\\cybernetics\\task-2\\patientvisitmanagementsystem\\patientvisitmanagementsystem.applicationlayer\\services\\analyticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6E6A87A-B799-43EC-B94B-DF31E9DF6C34}|PatientVisitManagementSystem.ApplicationLayer\\PatientVisitManagementSystem.ApplicationLayer.csproj|solutionrelative:patientvisitmanagementsystem.applicationlayer\\services\\analyticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -18,6 +27,32 @@
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AnalyticsService.cs",
+              "DocumentMoniker": "C:\\Users\\Musta\\OneDrive\\Desktop\\CyberNetics\\task-2\\PatientVisitManagementSystem\\PatientVisitManagementSystem.ApplicationLayer\\Services\\AnalyticsService.cs",
+              "RelativeDocumentMoniker": "PatientVisitManagementSystem.ApplicationLayer\\Services\\AnalyticsService.cs",
+              "ToolTip": "C:\\Users\\Musta\\OneDrive\\Desktop\\CyberNetics\\task-2\\PatientVisitManagementSystem\\PatientVisitManagementSystem.ApplicationLayer\\Services\\AnalyticsService.cs",
+              "RelativeToolTip": "PatientVisitManagementSystem.ApplicationLayer\\Services\\AnalyticsService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwB4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T03:24:24.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AnalyticsController.cs",
+              "DocumentMoniker": "C:\\Users\\Musta\\OneDrive\\Desktop\\CyberNetics\\task-2\\PatientVisitManagementSystem\\PatientVisitManagementSystem\\Controllers\\AnalyticsController.cs",
+              "RelativeDocumentMoniker": "PatientVisitManagementSystem\\Controllers\\AnalyticsController.cs",
+              "ToolTip": "C:\\Users\\Musta\\OneDrive\\Desktop\\CyberNetics\\task-2\\PatientVisitManagementSystem\\PatientVisitManagementSystem\\Controllers\\AnalyticsController.cs",
+              "RelativeToolTip": "PatientVisitManagementSystem\\Controllers\\AnalyticsController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T03:21:51.318Z",
+              "EditorCaption": ""
             }
           ]
         }

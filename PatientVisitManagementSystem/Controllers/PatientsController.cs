@@ -1,5 +1,7 @@
 ﻿using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
+using System.Collections.Generic;
+using System.Threading.Tasks;
 using PatientVisitManagementSystem.ApplicationLayer.DTOs.Billing;
 using PatientVisitManagementSystem.ApplicationLayer.DTOs.LabResult;
 using PatientVisitManagementSystem.ApplicationLayer.DTOs.Patient;

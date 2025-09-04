@@ -11,6 +11,7 @@ namespace PatientVisitManagementSystem.DomainLayer.Interfaces
          IPatientRepository patientRepository { get; }
          IVisitRepository visitRepository { get; }
          IBillingRepository billingRepository { get; }
+        IAnalyticsRepository analyticsRepository { get; }
           
         Task<bool> SaveAsync();
     }

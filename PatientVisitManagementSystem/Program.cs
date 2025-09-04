@@ -1,10 +1,14 @@
 
+using Microsoft.AspNetCore.Builder;
+using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Hosting;
 using Microsoft.EntityFrameworkCore;
 using PatientVisitManagementSystem.ApplicationLayer.IServicesInterfaces;
 using PatientVisitManagementSystem.ApplicationLayer.Services;
 using PatientVisitManagementSystem.DomainLayer.Interfaces;
 using PatientVisitManagementSystem.InfraStructureLayer.Data.Context;
 using PatientVisitManagementSystem.InfraStructureLayer.Data.IUnitOfWorkImplementation;
+using Microsoft.Extensions.Configuration;
 
 namespace PatientVisitManagementSystem
 {
@@ -26,6 +30,7 @@ namespace PatientVisitManagementSystem
             builder.Services.AddScoped<IPatientService,PatientService>();
             builder.Services.AddScoped<IVisitService,VisitService>();
             builder.Services.AddScoped<IBillingService,BillingService>();
+            builder.Services.AddScoped<IAnalyticService,AnalyticsService>();
             var app = builder.Build();
 
             // Configure the HTTP request pipeline.
